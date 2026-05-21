@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gestion de Bibliothèque</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <h1>Gestion de Bibliothèque</h1>
+    <nav>
+      <button class="tab-button" data-tab="dashboard">Tableau de bord</button>
+      <button class="tab-button" data-tab="livres">Livres</button>
+      <button class="tab-button" data-tab="lecteurs">Lecteurs</button>
+      <button class="tab-button" data-tab="reservations">Réservations</button>
+    </nav>
+  </header>
+
+  <main id="app">
+    <!-- Dashboard -->
+    <section class="tab-panel" id="dashboard" hidden>
+      <h2>Statistiques</h2>
+      <div class="stats-grid" id="stats-grid"></div>
+    </section>
+
+    <!-- Livres -->
+    <section class="tab-panel" id="livres" hidden>
+      <h2>Livres</h2>
+      <div class="toolbar">
+        <input type="text" id="search-livre" placeholder="Recherche titre ou auteur..." />
+        <button id="add-livre"> Ajouter</button>
+      </div>
+      <div class="cards" id="livre-cards"></div>
+    </section>
+
+    <!-- Lecteurs -->
+    <section class="tab-panel" id="lecteurs" hidden>
+      <h2>Lecteurs</h2>
+      <div class="toolbar">
+        <button id="add-lecteur">Ajouter</button>
+      </div>
+      <div class="cards" id="lecteur-cards"></div>
+    </section>
+
+    <!-- Réservations -->
+    <section class="tab-panel" id="reservations" hidden>
+      <h2>Réservations</h2>
+      <button id="add-reservation">Réserver</button>
+      <div class="cards" id="reservation-cards"></div>
+    </section>
+  </main>
+
+  <!-- Modals (add / edit) -->
+  <div class="modal" id="modal" hidden>
+    <div class="modal-content" id="modal-content"></div>
+  </div>
+
+  <div class="toast" id="toast" hidden></div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
